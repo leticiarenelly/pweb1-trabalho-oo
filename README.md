@@ -54,7 +54,7 @@ Página ou item inexistente responde **404** (em HTML ou em JSON). Dados recusad
 
 | Formulário com recusa | JSON |
 |---|---|
-| ![Formulário](docs/img/formulario-recusa.png) | ![JSON](docs/img/json.png) |
+| ![Formulário](docs/img/formulsrio-recusa.png) | ![JSON](docs/img/comanda-json.png) |
 
 ## Onde está cada requisito
 
